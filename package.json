@@ -1,11 +1,10 @@
 {
   "name": "ny2027-winter-city",
   "version": "1.0.0",
-  "description": "Yangi yil 2027 tanlovi uchun multiplayer qishki shahar o'yini (Junior IT)",
+  "description": "Yangi yil 2027 tanlovi uchun multiplayer qishki shahar o'yini",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.21.2",

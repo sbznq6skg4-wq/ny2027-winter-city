@@ -9,14 +9,12 @@
   <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
 </head>
 <body>
-  <!-- Landing -->
   <div id="landing">
     <div id="video-carousel">
       <video id="v1" class="greeting-video" muted loop playsinline></video>
       <video id="v2" class="greeting-video" muted loop playsinline style="display:none"></video>
       <button id="mute-videos">🔇</button>
     </div>
-
     <div id="top-panel">
       <div id="music-player">
         <button id="play-music">▶</button>
@@ -25,14 +23,12 @@
       </div>
       <button id="snow-toggle">❄️ Qor: ON</button>
     </div>
-
     <div id="bottom-actions">
       <button id="wish-btn">Tilak yozish / Tabrik</button>
       <button id="start-game">O‘yinni boshlash</button>
     </div>
   </div>
 
-  <!-- Game -->
   <div id="game" style="display:none">
     <canvas id="game-canvas"></canvas>
     <div id="minimap"></div>
@@ -42,9 +38,6 @@
         <button data-item="snowball">⛄ Qorbo‘ron</button>
         <button data-item="gift">🎁 Sovg‘a</button>
       </div>
-      <div id="missions">
-        <div>Missiyalar: sovg‘a tarqatish | qorbola | archa bezatish | tilak</div>
-      </div>
     </div>
     <div id="dialog-buttons">
       <button data-dialog="salom">Salom</button>
@@ -52,32 +45,13 @@
       <button data-dialog="lessons">Darslar</button>
     </div>
     <button id="enter-building">E — Binoga kirish</button>
-    <button id="back-to-landing">← Landing</button>
   </div>
 
-  <!-- Modals -->
   <div id="wish-modal" class="modal">
     <div class="modal-content">
-      <h3>Tilak / Tabrik yozing</h3>
-      <textarea id="wish-text" rows="4" placeholder="Yangi yil 2027 tilagingiz..."></textarea>
+      <h3>Tilak yozing</h3>
+      <textarea id="wish-text" rows="4"></textarea>
       <button id="send-wish">Yuborish</button>
-      <button class="close-modal">Yopish</button>
-    </div>
-  </div>
-
-  <div id="prompt-history" class="modal">
-    <div class="modal-content">
-      <h3>Promptlar tarixi</h3>
-      <ul id="history-list"></ul>
-      <button class="close-modal">Yopish</button>
-    </div>
-  </div>
-
-  <div id="comment-modal" class="modal">
-    <div class="modal-content">
-      <h3>Qisqacha izoh</h3>
-      <textarea id="comment-text" rows="3"></textarea>
-      <button id="save-comment">Saqlash</button>
       <button class="close-modal">Yopish</button>
     </div>
   </div>

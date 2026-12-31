@@ -4,23 +4,22 @@ body { font-family: system-ui, sans-serif; background: #0a1628; color: white; ov
 #landing { position: relative; height: 100vh; display: flex; flex-direction: column; }
 #video-carousel { flex: 1; position: relative; background: #000; }
 .greeting-video { width: 100%; height: 100%; object-fit: cover; }
-#mute-videos { position: absolute; bottom: 20px; right: 20px; padding: 10px 15px; font-size: 18px; background: rgba(0,0,0,0.6); color: white; border: none; border-radius: 8px; cursor: pointer; }
+#mute-videos { position: absolute; bottom: 20px; right: 20px; padding: 10px 15px; background: rgba(0,0,0,0.6); color: white; border: none; border-radius: 8px; }
 
-#top-panel { position: absolute; top: 15px; left: 15px; right: 15px; display: flex; justify-content: space-between; align-items: center; z-index: 10; }
+#top-panel { position: absolute; top: 15px; left: 15px; right: 15px; display: flex; justify-content: space-between; }
 #music-player { display: flex; align-items: center; gap: 10px; background: rgba(0,0,0,0.7); padding: 8px 12px; border-radius: 20px; }
-#snow-toggle { background: #1e3a5f; color: white; border: none; padding: 8px 16px; border-radius: 20px; cursor: pointer; }
+#snow-toggle { background: #1e3a5f; color: white; border: none; padding: 8px 16px; border-radius: 20px; }
 
-#bottom-actions { position: absolute; bottom: 30px; left: 0; right: 0; display: flex; justify-content: center; gap: 20px; z-index: 10; }
-#bottom-actions button { padding: 14px 28px; font-size: 16px; border: none; border-radius: 30px; cursor: pointer; background: linear-gradient(135deg, #c41e3a, #8b0000); color: white; }
+#bottom-actions { position: absolute; bottom: 30px; left: 0; right: 0; display: flex; justify-content: center; gap: 20px; }
+#bottom-actions button { padding: 14px 28px; border: none; border-radius: 30px; background: linear-gradient(135deg, #c41e3a, #8b0000); color: white; }
 
 #game { position: relative; width: 100vw; height: 100vh; }
 #game-canvas { width: 100%; height: 100%; display: block; }
-#minimap { position: absolute; bottom: 20px; right: 20px; width: 150px; height: 150px; background: rgba(0,0,0,0.6); border: 2px solid #fff; border-radius: 8px; }
+#minimap { position: absolute; bottom: 20px; right: 20px; width: 150px; height: 150px; background: rgba(0,0,0,0.6); border: 2px solid #fff; }
 #hud { position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px; }
-#inventory button, #dialog-buttons button { margin: 4px; padding: 6px 12px; background: #2a4a7a; color: white; border: none; border-radius: 6px; cursor: pointer; }
-#enter-building, #back-to-landing { position: absolute; bottom: 20px; left: 20px; padding: 10px 16px; background: #c41e3a; color: white; border: none; border-radius: 8px; cursor: pointer; }
+#inventory button { margin: 4px; padding: 6px 12px; background: #2a4a7a; color: white; border: none; border-radius: 6px; }
 
-.modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); z-index: 100; align-items: center; justify-content: center; }
+.modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); align-items: center; justify-content: center; }
 .modal-content { background: #1a2a44; padding: 24px; border-radius: 12px; width: 90%; max-width: 420px; }
-.modal textarea { width: 100%; margin: 10px 0; padding: 8px; border-radius: 6px; }
-.modal button { margin-right: 8px; padding: 8px 14px; border: none; border-radius: 6px; cursor: pointer; background: #c41e3a; color: white; }
+.modal textarea { width: 100%; margin: 10px 0; padding: 8px; }
+.modal button { margin-right: 8px; padding: 8px 14px; background: #c41e3a; color: white; border: none; border-radius: 6px; }
